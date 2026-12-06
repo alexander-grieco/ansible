@@ -1,0 +1,3 @@
+# Vaults/keys the 1Password SSH agent is allowed to serve
+[[ssh-keys]]
+vault = "Shared"

@@ -13,7 +13,3 @@
   shell: cd $HOME/.dotfiles && ./mac
   tags:
     - mac
-- name: Stow dotfiles Arch
-  shell: cd $HOME/.dotfiles && ./arch
-  tags:
-    - arch
